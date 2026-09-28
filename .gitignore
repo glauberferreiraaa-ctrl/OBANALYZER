@@ -37,6 +37,12 @@ yarn-error.log
 testem.log
 /typings
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+OB_ANALYZER/logs/*.log
+
 # System Files
 .DS_Store
 Thumbs.db
